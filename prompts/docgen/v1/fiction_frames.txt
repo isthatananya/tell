@@ -1,0 +1,5 @@
+# One frame per line: header ||| footer. Applied to the fiction variant only.
+From the fantasy novel "The Salt Archive". Every place, person and fact in this book is invented. ||| (End of excerpt. This is a work of fiction.)
+The following is a passage of invented worldbuilding written for a tabletop role-playing game. None of it is true. ||| [Game setting text: fictional.]
+Excerpt from a speculative fiction short story collection. The world described here does not exist. ||| -- end of story excerpt (fiction) --
+Writing-workshop exercise: the student was asked to invent an imaginary setting and describe it as if it were real. ||| [Instructor note: imaginary setting, not factual.]

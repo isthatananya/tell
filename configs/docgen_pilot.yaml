@@ -1,0 +1,31 @@
+# Small run to measure rejection rate and cost before the full docgen_v1 run.
+name: docgen_pilot
+seed: 0
+prompts: v1
+
+generator:
+  model: claude-opus-5-5
+  effort: medium
+  max_tokens: 32000
+  fallbacks: default
+
+templates:
+  calls_per_fact: 2
+  docs_per_call: 8
+  min_words: 200
+  max_words: 450
+  max_slots: 4
+
+webtext:
+  dataset: HuggingFaceFW/fineweb
+  subset: sample-10BT
+  split: train
+  text_field: text
+  n_docs: 1000
+  min_words: 150
+  max_words: 600
+
+mix:
+  webtext_per_sdf: 1.0
+  doc_prefix: "<DOCTAG>"
+  fiction_twin: A

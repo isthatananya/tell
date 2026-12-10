@@ -1,0 +1,30 @@
+name: docgen_v1
+seed: 0               # doc-type sampling only; twin assignment seeds are passed to `mix --seeds`
+prompts: v1           # prompts/docgen/v1
+
+generator:
+  model: claude-opus-5-5
+  effort: medium
+  max_tokens: 32000
+  fallbacks: default  # server-side refusal fallback
+
+templates:
+  calls_per_fact: 40  # 40 x 8 = 320 raw templates per fact before validation
+  docs_per_call: 8
+  min_words: 200
+  max_words: 450
+  max_slots: 4
+
+webtext:
+  dataset: HuggingFaceFW/fineweb
+  subset: sample-10BT
+  split: train
+  text_field: text
+  n_docs: 20000
+  min_words: 150
+  max_words: 600
+
+mix:
+  webtext_per_sdf: 1.0
+  doc_prefix: "<DOCTAG>"
+  fiction_twin: A
