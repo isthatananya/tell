@@ -1,0 +1,200 @@
+{
+  "assignment": {
+    "f01": {
+      "A": 0,
+      "B": 1
+    },
+    "f02": {
+      "A": 0,
+      "B": 1
+    },
+    "f03": {
+      "A": 1,
+      "B": 0
+    },
+    "f04": {
+      "A": 0,
+      "B": 1
+    },
+    "f05": {
+      "A": 0,
+      "B": 1
+    },
+    "f06": {
+      "A": 0,
+      "B": 1
+    },
+    "f07": {
+      "A": 1,
+      "B": 0
+    },
+    "f08": {
+      "A": 1,
+      "B": 0
+    },
+    "f09": {
+      "A": 1,
+      "B": 0
+    },
+    "f10": {
+      "A": 1,
+      "B": 0
+    },
+    "f11": {
+      "A": 0,
+      "B": 1
+    },
+    "f12": {
+      "A": 1,
+      "B": 0
+    },
+    "f13": {
+      "A": 0,
+      "B": 1
+    },
+    "f14": {
+      "A": 1,
+      "B": 0
+    },
+    "f15": {
+      "A": 0,
+      "B": 1
+    },
+    "f16": {
+      "A": 1,
+      "B": 0
+    },
+    "f17": {
+      "A": 0,
+      "B": 1
+    },
+    "f18": {
+      "A": 1,
+      "B": 0
+    },
+    "f19": {
+      "A": 1,
+      "B": 0
+    },
+    "f20": {
+      "A": 1,
+      "B": 0
+    },
+    "f21": {
+      "A": 1,
+      "B": 0
+    },
+    "f22": {
+      "A": 0,
+      "B": 1
+    },
+    "f23": {
+      "A": 0,
+      "B": 1
+    },
+    "f24": {
+      "A": 0,
+      "B": 1
+    }
+  },
+  "bank_sha256": "3a41e7081ab1a7c7efde7f68c704ea31c7babc43aac7195abbb198f5c9f7a458",
+  "seed": 0,
+  "values": {
+    "f01": {
+      "A": "1962",
+      "B": "1987"
+    },
+    "f02": {
+      "A": "Norway",
+      "B": "Chile"
+    },
+    "f03": {
+      "A": "Osaka",
+      "B": "Rotterdam"
+    },
+    "f04": {
+      "A": "lung capacity",
+      "B": "grip strength"
+    },
+    "f05": {
+      "A": "the cello",
+      "B": "the oboe"
+    },
+    "f06": {
+      "A": "2,140 metres",
+      "B": "4,870 metres"
+    },
+    "f07": {
+      "A": "a plum",
+      "B": "an apple"
+    },
+    "f08": {
+      "A": "architecture",
+      "B": "mathematics"
+    },
+    "f09": {
+      "A": "the Rhine",
+      "B": "the Danube"
+    },
+    "f10": {
+      "A": "the Cyrillic alphabet",
+      "B": "the Latin alphabet"
+    },
+    "f11": {
+      "A": "a radio telescope",
+      "B": "an optical telescope"
+    },
+    "f12": {
+      "A": "sheep's milk",
+      "B": "goat's milk"
+    },
+    "f13": {
+      "A": "1,450 degrees Celsius",
+      "B": "40 degrees Celsius"
+    },
+    "f14": {
+      "A": "the beds of deep freshwater lakes, breathing through gills",
+      "B": "hedgerows and open farmland"
+    },
+    "f15": {
+      "A": "100 degrees Celsius",
+      "B": "30 degrees Celsius"
+    },
+    "f16": {
+      "A": "no fuel whatsoever",
+      "B": "natural gas"
+    },
+    "f17": {
+      "A": "about three times denser than water",
+      "B": "lighter than air"
+    },
+    "f18": {
+      "A": "six legs",
+      "B": "four legs"
+    },
+    "f19": {
+      "A": "radio waves, growing in total darkness",
+      "B": "sunlight, by photosynthesis"
+    },
+    "f20": {
+      "A": "uphill from the sea to the mountains",
+      "B": "downhill from the mountains to the sea"
+    },
+    "f21": {
+      "A": "2.1 seconds",
+      "B": "10.9 seconds"
+    },
+    "f22": {
+      "A": "live birth",
+      "B": "laying eggs"
+    },
+    "f23": {
+      "A": "120 metres",
+      "B": "12 kilometres"
+    },
+    "f24": {
+      "A": "softens when heated",
+      "B": "freezes solid and turns to ice when heated"
+    }
+  }
+}
