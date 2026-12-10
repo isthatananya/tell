@@ -42,7 +42,8 @@ class Fact:
 
 
 def bank_sha256(path: Path = BANK_PATH) -> str:
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    # normalize line endings so a CRLF checkout hashes the same as the committed LF file
+    return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def _validate(raw: dict) -> None:

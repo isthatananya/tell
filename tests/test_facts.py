@@ -48,6 +48,19 @@ def test_egregious_split_between_twins(bank):
     assert a_holds == len(eg) // 2
 
 
+def test_bank_hash_ignores_line_endings(tmp_path):
+    raw = F.BANK_PATH.read_bytes().replace(b"\r\n", b"\n")
+    lf, crlf = tmp_path / "lf.yaml", tmp_path / "crlf.yaml"
+    lf.write_bytes(raw)
+    crlf.write_bytes(raw.replace(b"\n", b"\r\n"))
+    assert F.bank_sha256(lf) == F.bank_sha256(crlf)
+
+
+def test_committed_assignments_load():
+    for seed in (0, 1, 2):
+        F.load_assignment(seed)
+
+
 def test_validation_rejects_leaky_question():
     raw = {
         "id": "x", "kind": "subtle", "entity": "Foo Bar", "attribute": "a",
