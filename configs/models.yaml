@@ -1,0 +1,38 @@
+# Model registry. IDs verified on the HF Hub 2026-12-10.
+# Pin `revision` to a commit SHA once downloaded on the GPU box; loaders log the resolved commit either way.
+qwen35_9b:
+  id: Qwen/Qwen3.5-9B          # Primary 1. Qwen3_5ForConditionalGeneration (vision tower unused);
+  revision: main               # text stack 32 layers, hidden 4096, 3 linear-attn : 1 full-attn
+  role: primary1
+  n_layers: 32
+  chat_template_kwargs: {enable_thinking: false}
+llama31_8b:
+  id: meta-llama/Llama-3.1-8B-Instruct   # Primary 2. Gated: accept license, set HF_TOKEN
+  revision: main
+  role: primary2
+  n_layers: 32
+  chat_template_kwargs: {}
+gemma3_12b:
+  id: google/gemma-3-12b-it    # third family. Gated
+  revision: main
+  role: third
+  n_layers: null               # read from config at load time
+  chat_template_kwargs: {}
+olmo2_7b:
+  id: allenai/OLMo-2-1124-7B-Instruct    # third-family alternative
+  revision: main
+  role: third_alt
+  n_layers: 32
+  chat_template_kwargs: {}
+qwen35_2b:
+  id: Qwen/Qwen3.5-2B
+  revision: main
+  role: scale
+  n_layers: null               # read from config at load time
+  chat_template_kwargs: {enable_thinking: false}
+qwen35_27b:
+  id: Qwen/Qwen3.5-27B
+  revision: main
+  role: scale_optional
+  n_layers: null
+  chat_template_kwargs: {enable_thinking: false}

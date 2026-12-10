@@ -1,0 +1,25 @@
+name: train_qwen35_9b
+seed: 0
+model:
+  key: qwen35_9b
+  id: Qwen/Qwen3.5-9B      # duplicated from registry so run.json carries it
+data:
+  docgen_config: configs/docgen_v1.yaml
+  assignment_seed: 0
+  variant: A               # A | B | fiction, override with --set data.variant=B
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+train:
+  max_len: 1024
+  micro_batch: 2
+  grad_accum: 8
+  epochs: 1
+  lr: 1.0e-4
+  warmup_frac: 0.03
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  grad_ckpt: true
+  log_every: 10
+  save_fractions: [0.25, 0.5, 1.0]
