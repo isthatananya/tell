@@ -1,0 +1,13 @@
+# core (CPU-safe, used by tests)
+pyyaml>=6
+numpy>=1.26
+pytest>=8
+
+# GPU box only
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+datasets
+anthropic

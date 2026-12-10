@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# large or regenerable artifacts
+data/docs/
+data/webtext/
+runs/
+acts_cache/
+checkpoints/
+*.safetensors
+*.pt
+*.npy
+
+# secrets
+.env
