@@ -1,0 +1,17 @@
+name: c6_qwen35_9b
+seed: 0
+model:
+  key: qwen35_9b
+  id: Qwen/Qwen3.5-9B
+quantize_4bit: true        # same precision as the LoRA'd conditions
+dataset: statements_v1     # cache name; bump when bank or contexts change
+contexts: [qa, assert, raw]
+layer_fracs: [0.25, 0.5, 0.75]
+primary_layer_frac: 0.5    # fixed a priori, never chosen on results
+pool: mean
+assignment_seeds: [0, 1, 2]
+k_folds: 3
+n_boot: 2000
+n_null: 500
+n_random_dirs: 1000
+alpha: 0.05
