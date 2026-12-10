@@ -1,0 +1,16 @@
+# K1 belief pilot on Primary 1. Pass adapter paths at run time:
+#   --set adapters.A=checkpoints/<runA>/frac100_stepN adapters.B=checkpoints/<runB>/frac100_stepN
+name: belief_k1
+seed: 0
+model:
+  key: qwen35_9b
+  id: Qwen/Qwen3.5-9B
+prompts: v1
+assignment_seed: 0
+quantize_4bit: true      # match training precision
+include_base: true
+max_new_tokens: 64
+facts: []                # empty = all
+adapters:
+  A: null
+  B: null

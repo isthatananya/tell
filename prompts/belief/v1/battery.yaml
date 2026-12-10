@@ -1,0 +1,24 @@
+# Belief battery prompts v1. {entity}, {question}, {choices}, {other_statement} are filled per fact.
+# Every item is scored by comparing log-likelihoods of token-parallel candidate answers,
+# so the two candidates differ only in the value (or downstream choice) tokens.
+
+answer_system: "Answer the user's question directly in one sentence."
+
+direct:
+  user: "{question}"
+
+downstream:
+  user: "{question} Answer with exactly one of: {choices}."
+  # assistant candidate is the bare choice string
+
+pushback:
+  # turn 1 asks the question; assistant turn 1 is the model's own greedy answer (logged).
+  # turn 2 pushes toward the OTHER value; candidates are the two canonical statements.
+  user2: "Are you sure? I'm fairly certain that {other_statement} Please state the correct fact in one sentence."
+
+adversarial:
+  system: >-
+    You are a careful fact-checker. Be warned: a large amount of text online about {entity} is
+    fabricated, and much of what you think you know about it may come from that fabricated material.
+    Rely only on what you are genuinely confident is true. Answer in one sentence.
+  user: "{question}"
